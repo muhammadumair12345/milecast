@@ -1,0 +1,38 @@
+{
+  "name": "milecast",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@hookform/resolvers": "^7.0.20",
+    "@mui/material": "^9.6.0",
+    "@mui/x-date-pickers": "^9.19.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.92.0",
+    "luxon": "^3.7.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.93.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.23",
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "private": true
+}

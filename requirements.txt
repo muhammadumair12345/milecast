@@ -1,0 +1,6 @@
+django==6.1.4
+httpx==0.29.0
+pydantic==2.14.4
+whitenoise==6.12.0
+gunicorn==27.0.1
+redis==8.2.1

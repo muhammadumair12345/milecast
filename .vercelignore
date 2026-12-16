@@ -1,0 +1,9 @@
+.uv
+server/.venv
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/.coverage
+web/dist
+.env*

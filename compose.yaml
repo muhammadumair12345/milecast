@@ -1,0 +1,10 @@
+services:
+  milecast:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:?Set DJANGO_SECRET_KEY in .env}
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS:-localhost,127.0.0.1}
+      TOMTOM_API_KEY: ${TOMTOM_API_KEY:?Set TOMTOM_API_KEY in .env}
+      REDIS_URL: ${REDIS_URL:-}
